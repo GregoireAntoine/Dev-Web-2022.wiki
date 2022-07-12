@@ -16,3 +16,20 @@
 2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 4. ... 
+
+
+
+### page produits
+### page produits tri des produits
+### page produit ajouter au panier
+### timeline
+### panier voir
+### panier ajouter supprimer produit
+### Login
+### date de commande
+### page récapitulative
+### page confirmation
+### home descriptions info générale
+### home bestesellers
+### home google maps
+### navbar
