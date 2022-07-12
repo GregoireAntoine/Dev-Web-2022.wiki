@@ -12,12 +12,14 @@ Grégoire Antoine | GregoireAntoine | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Le projet est un site web de réservation en ligne pour les produits d'une boulangerie. Le boulanger estime passer trop de temps au téléphone à prendre les commandes de ces clients. Il désir donc faire passer ses clients par un site web qui prendrait à sa place les commandes des clients. 
+
+
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Django 
+* Frontend : Bootstrap, Materialize
 * ... 
 
 ## Site du projet
