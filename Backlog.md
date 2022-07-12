@@ -52,8 +52,15 @@ En tant que client de la boulangerie je souhaite avoir un récapitulatif de ma c
 En tant que client de la boulangerie je souhaite avoir un message de confirmation afin de m'assurer que ma commande à bien été réceptionnée.(Grégoire Antoine)
 
 ### Page commande voir les commandes ( clients ) 
+
+Le client doit pouvoir voir toutes les commandes qu'il a en cour sous forme d'un tableau par commande passée
+
 ### page commande suppression commande
+
+Le client doit pouvoir supprimer une commande à lui
+
 ### page commande voir tout boulanger
+Le boulanger doit avoir une page reprenant l'ensemble des commande triée par jour. doit être capable de les supprimer.
 
 ### home descriptions info générale
 
