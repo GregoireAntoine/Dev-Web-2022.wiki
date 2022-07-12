@@ -22,7 +22,6 @@
 ### page produits
 ### page produits tri des produits
 ### page produit ajouter au panier
-### timeline
 ### panier voir
 ### panier ajouter supprimer produit
 ### Login
@@ -33,3 +32,4 @@
 ### home bestesellers
 ### home google maps
 ### navbar
+### timeline
