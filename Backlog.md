@@ -12,10 +12,6 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
 
 
 
@@ -52,11 +48,30 @@ En tant que client de la boulangerie je souhaite pouvoir choisir la date de réc
 En tant que client de la boulangerie je souhaite avoir un récapitulatif de ma commande avant de la valider afin de m'assurer de la bonne teneur de mon panier et de la date que j'ai renseignée.
 
 ### page confirmation
+
+En tant que client de la boulangerie je souhaite avoir un message de confirmation afin de m'assurer que ma commande à bien été réceptionnée.
+
 ### Page commande voir les commandes ( clients ) 
 ### page commande suppression commande
-### page commande boulanger
+### page commande voir tout boulanger
+
 ### home descriptions info générale
+
+En tant que client de la boulangerie je souhaite avoir les informations générales de la boulangerie afin d'être informé au mieux sur celle-ci.
+
 ### home bestesellers
+
+En tant que client peu habitué de la boulangerie je souhaite avoir les produits tendances afin de potentiellement m'aider dans le choix de ma commande.
+
 ### home google maps
+
+En tant que client de la boulangerie je souhaite savoir où se situe celle-ci afin d'être sur de ne pas me tromper d'adresse lorsque j'irai réceptionner ma commande.
+
+
 ### navbar
+
+En tant que client de la boulangerie je souhaite avoir la capacité de me déplacer entre toute les pages afin de pouvoir consulter chacune d'elle le plus aisément du monde.
+
 ### timeline
+
+En tant que client de la boulangerie je souhaite avoir une timeline du processus de commande afin de savoir où je me trouve dans le processus de commande.
