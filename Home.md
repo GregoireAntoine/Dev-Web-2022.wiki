@@ -19,8 +19,8 @@ Le projet est un site web de réservation en ligne pour les produits d'une boula
 ## Technologies choisies
 
 * Backend : Django 
-* Frontend : Bootstrap, Materialize
-* ... 
+* Frontend : Angular
+* Données : PostegreSQL
 
 ## Site du projet
 
