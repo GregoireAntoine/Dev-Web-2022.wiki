@@ -53,7 +53,7 @@ Nous avons aussi réfléchis le site comme le chemin exact que fait le cerveau d
 2. Il choisit et garde en mémoire (ici dans un panier) les articles qu'il souhaite.
 3. Il choisit la date à laquelle la commande doit être prête.
 4. Il vérifie que ça commande est correct et complète.
-5. Il la valide et reçoit confirmation que ça commande a bien été prise en comtpe.
+5. Il la valide et reçoit confirmation que ça commande a bien été prise en compte.
 
 Toutes ces étapes mis à part la 1 et 2 sont à chaque fois des pages distinctes. Ce qui permet à l'utilisateur de ne devoir faire que une chose à la fois et donc être sûr de ce qu'il fait. Aussi le site est construit de façon à ce que le client ne puisse pas passer à l'étape 3 si l'étape 2 n'est pas effectué ( panier vide ). De même pour toute les autres étapes. Pour pouvoir avoir accès à une page d'une étape de commande toute les autres étapes doivent avoir été effectuées.
 
@@ -61,7 +61,7 @@ Nous avons choisi de mettre en place un système de timeline afin que l'utilisat
 
 Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la navbar. 
 
-Avec notre client nous avons décider d'opté pour un design simple et clair pour diverse raison. Premièrement Au moins le design est extravagant et sort de l'ordinaire au moins le site vieillira mal avec le temps. Ensuite Au plus un site est clair, au plus l'utilisateur aura facile à l'utiliser.
+Avec notre client nous avons décider d'opté pour un design simple et clair pour diverse raison. Premièrement Au moins le design est extravagant et sort de l'ordinaire au moins le site vieillira mal avec le temps. Ensuite Au plus un site est clair, au plus l'utilisateur aura facile à l'utiliser. Tout les choix fait par rapport au design du site sont beaucoup plus détaillé dans le chapitre suivant.
 
 2. Design 
 
