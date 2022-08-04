@@ -47,6 +47,7 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 Pour la partie UI, le produit que notre client souhaite n'a pas besoin de laisser à l'utilisateur la possibilité d'utiliser 10 000 inputs différents en même temps. Premièrement pour éviter à l'utilisateur de rentrer des informations incorrects ( pas au bon format pour les dates, inexistantes dans la base de données,...) nous avons décidez d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le framework pour la récupération de certaines données tel que les dates par exemple. 
 
+Le site sera d'abord constitué d'une page home reprenant les informations globales de la boulangerie, les horaires, l'adresse, des textes accrocheurs et quelques images.
 Nous avons aussi réfléchis le site comme le chemin exact que fait le cerveau de l'utilisateur lorsque il passe sa commande part téléphone : 
 
 1. Il réfléchit à l'ensemble des articles que la boulangerie propose.
@@ -65,6 +66,22 @@ Avec notre client nous avons décider d'opté pour un design simple et clair pou
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Le client n'avait pas énormément d'attente quant au design du site web. Nous en avons discuter avec lui et lui avons donc proposé une structure simple, clair et concise afin d'être sur de ne pas perdre les gens avec trop d'informations en même temps a même endroit. Dans ce design nous avons choisit la police par défaut des navigateurs afin de s'assurer premièrement qu'il n'y ai pas de bugs d'affichage si l'on utilisait une police trop lourde mais aussi comme dit précédement, au moins un site est extraordinaire dans son design au moins il vieillit vite. Voici les exemples choisit.
+
+1. page reprenant les produits
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image1wiki.PNG)
+
+2. la page pour modifier la composition de son panier 
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image2wiki.PNG)
+
+3. la page de reprise de la date
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image3wiki.PNG)
+
+4. récapitulatif des informations de la commande
+
+![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image4wiki.PNG)
 
 
