@@ -69,6 +69,7 @@ Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une
 # Base de données : Postegresql
 
 ### 1. Justification du choix 
+Nous avons choisi Postegresql Pour plusieurs raison mais une nous parait plus importante que les autres, en effet Django prend en charge de nombreuses base de données mais lorsque l'on se renseigne sur laquelle est la meilleure à utiliser avec ce langage un seul nom revient tout le temps et ces celui de Postegresql. En allant en lire d'avantage sur le pourquoi tout le monde conseil cette base de donnée nous avons trouvé que cette base de donnée est la plus documenté dans la doc de Django ce qui est déjà un gros indice. Ensuite, étant donné que celle-ci est très prônée par les développeurs django, il est aisé de trouver de l'aide et des exemples qui peuvent résoudre certains problèmes rencontré lors du développement du projet. 
 
 ### 2. Diagrammes
 
@@ -81,12 +82,19 @@ Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une
 Angular
 
 ### 1. Justification du choix du framework JS
+Nous avons choisi d'utiliser Angular pour plusieurs raisons. Premièrement sur le plan mondial Angular prend de plus en plus d'ampleur. Ensuite, avec django il est conseillé si l'on utilise pas django en frontend aussi d'utiliser Angular. Mais quel sont les points positifs d'angular ainsi que ces avantages par rapport à d'autres framework tel que React par exemple ?
+Angular fournit des pages web réactives et performantes sur le principe d'une "One page App". Ce framework vient aussi avec une série de modules très intéressants et qui rendent plus facile le développement de certains éléments. Aussi sur un point de vue de plus long therme, nous trouvons l'assistance Google avec une documentation des plus exemplaire et une excellente assistance communautaire. Enfin il y a sa fonctionnalité de liaison de données bidirectionnelle. Cela signifie que lorsque le framework est déclenché par un événement dans le navigateur Web, il peut mettre à jour le module et les actions de l'utilisateur sur la page Web et modifier les modèles nécessaires et essentiels. Comme dans le cas ici si le boulanger décide de ne plus mettre à disposition un produit à la vente sur le site web.
+
 
 ### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
+Pour la partie css, nous avons utilisé bootstrap qui nous permet de gagner un temps considérable et de nous assurez de respecter les normes des sites e-commerce
+
 ### 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+Les fichiers des différentes pages sont chacuns dans un dossier séparer eux même situés dans le dossier projet `/src/app/component`. Chaque dossier de page comporte 3 fichier different un HTML afin d'avoir le rendu de la page, un fichier typescript qui va nous permettre de rendre cette page dynamique et enfin un fichier scss que nous n'utilisons pas étant donné que nous utilisons bootstrap.
+
+Nous avons aussi ajouter un dossier environnement dans le dossier `/src` celui reprends 2 fichier typescript qui nous permettent de découper notre code au maximum afin de garder un code clair, structuré et lisible.
 
 ### 4. Apparence
 
