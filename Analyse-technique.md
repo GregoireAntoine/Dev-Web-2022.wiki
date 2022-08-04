@@ -25,11 +25,16 @@ Django est en python contrairement à Node.js le python est plus facile à appre
 2. Organisation du code
 
 Le code est divisé en 5 fichiers principaux.
+
 1. view.py
+
 2. url.py
+
 3. admin.py
-4.serializer.py
-5.settings.py
+
+4. serializer.py
+
+5. settings.py
 
 
 3. Diagramme de classes UML
