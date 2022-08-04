@@ -8,7 +8,7 @@
 
 Django
 
-1. Justification du choix 
+### 1. Justification du choix 
 
 Nous avons choisi d'utiliser Django pour diverse raisons. Premièrement, cette technologie se base sur python qui est un langage de programmation très puissant et qui vise à se rependre de plus en plus dans le monde informatique grâce à ses capacités incroyables dans tous les domaines quels qu'ils soient. Ensuite, Django est composé d’un ensemble de composants et de modules qui facilitent un développement plus rapide et est utilisé par quelques-unes des plus grandes entreprises du monde comme Instagram, Mozilla, Spotify, Quora, YouTube, Reddit, Pinterest, Dropbox, bitly, Google, Disqus, etc. Aussi par rapport à l'API et sa fabrication, Django nous propose un framework django REST qui est un framework puissant qui sérialise les données de l’ORM Django qui gère toutes les migrations de bases de données et les requests SQL. 
 
@@ -22,7 +22,7 @@ Django est en python contrairement à Node.js le python est plus facile à appre
  ![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image5wiki.PNG)
 
 
-2. Organisation du code
+### 2. Organisation du code
 
 Le code est divisé en 5 fichiers principaux.
 
@@ -50,12 +50,12 @@ Ce fichier va contenir tout les paramètre de Django que ce soit les authentific
 
 Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
-3. Diagramme de classes UML
+### 3. Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-4. Fonctionnement
+### 4. Fonctionnement
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
@@ -67,9 +67,9 @@ Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
 # Base de données : Postegresql
 
-1. Justification du choix 
+### 1. Justification du choix 
 
-2. Diagrammes
+### 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
@@ -79,18 +79,18 @@ Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
 Angular
 
-1. Justification du choix du framework JS
+### 1. Justification du choix du framework JS
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+### 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
-3. Organisation du code
+### 3. Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
-4. Apparence
+### 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
-5.  Fonctionnement
+### 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
