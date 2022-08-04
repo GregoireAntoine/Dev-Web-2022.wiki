@@ -6,7 +6,7 @@
 
 # Backend
 
-**[Technologie choisie]**
+Django
 
 1. Justification du choix 
 
@@ -37,7 +37,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : Postegresql
 
 1. Justification du choix 
 
@@ -49,7 +49,7 @@ Exemples de ce qu'il ne faut pas faire :
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+Angular
 
 1. Justification du choix du framework JS
 
