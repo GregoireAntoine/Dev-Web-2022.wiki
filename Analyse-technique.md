@@ -28,14 +28,27 @@ Le code est divisé en 5 fichiers principaux.
 
 1. view.py
 
+Dans le fichier view va se trouver les class utilisés par les API. Celles-ci sont remplies des fonctions get/post en fonction de ce quelle doivent faire.
+
 2. url.py
+
+Ce fichier va contenir le chemin de chacune des api.
 
 3. admin.py
 
+Ce fichier va contenir ce qui va être afficher dans l'écran de contrôle de base de donnée fournit avec le framework.
+
 4. serializer.py
+
+Ce fichier va contenir autant de class qu'il n'y a d'API. Ces classes définisse la structure de ce que doit renvoyé l'api lorsque on y fait appel.
 
 5. settings.py
 
+Ce fichier va contenir tout les paramètre de Django que ce soit les authentifications pour certaines choses mais aussi les différentes bibliothèque que l'on va utiliser pour ce projet
+
+6. models.py
+
+Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
 3. Diagramme de classes UML
 
