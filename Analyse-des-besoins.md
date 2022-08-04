@@ -2,11 +2,11 @@
 
 1. Contexte
 
-Le boulanger commence à perdre trop de temps à prendre les nombreuses commandes passées par téléphone et souhaite se décharger de cette masse de travail par le biais d'un site web.
+Le boulanger commence à perdre trop de temps à prendre les nombreuses commandes passées par téléphone et souhaite se décharger de cette masse de travail par le biais d'un site web qui se chargerait de cela à sa place.
 
 2. Présentation du client et de son domaine d'activité
 
-Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à la vente du pain blanc, pain gris, baguette blanche, baguette grise, et quelques viennoiseries.  
+Le client est un boulanger dans la région de Mazy. Cette boulangerie propose à la vente du pain blanc, pain gris, baguette blanche, baguette grise, et quelques viennoiseries à la vente. Les clients peuvent soit se rendre dans la boulangerie et y acheté directement les produits qu'ils veulent, soit passer leur commande par téléphone pour ensuite se rendre en boutique pour payer et récupérer leur commande. 
 
 3. Description du besoin
 
@@ -33,8 +33,8 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
+| 03/07/2022   | Réfléxion sur le design| Choix des couleurs et des templates|
+| 25/07/2022   |Première démo          | Validation de la satisfaction des attentes du client|
 |              |                       |                    |
 
 
@@ -45,7 +45,23 @@ Le client désir avoir ce système en place dès la rentrée scolaire 2022
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+Pour la partie UI, le produit que notre client souhaite n'a pas besoin de laisser à l'utilisateur la possibilité d'utiliser 10 000 inputs différents en même temps. Premièrement pour éviter à l'utilisateur de rentrer des informations incorrects ( pas au bon format pour les dates, inexistantes dans la base de données,...) nous avons décidez d'utiliser un maximum de bouton qui doivent être clair quant à leur utilité. Mais aussi d'utiliser des outils fournit par le framework pour la récupération de certaines données tel que les dates par exemple. 
+
+Nous avons aussi réfléchis le site comme le chemin exact que fait le cerveau de l'utilisateur lorsque il passe sa commande part téléphone : 
+
+1. Il réfléchit à l'ensemble des articles que la boulangerie propose.
+2. Il choisit et garde en mémoire (ici dans un panier) les articles qu'il souhaite.
+3. Il choisit la date à laquelle la commande doit être prête.
+4. Il vérifie que ça commande est correct et complète.
+5. Il la valide et reçoit confirmation que ça commande a bien été prise en comtpe.
+
+Toutes ces étapes mis à part la 1 et 2 sont à chaque fois des pages distinctes. Ce qui permet à l'utilisateur de ne devoir faire que une chose à la fois et donc être sûr de ce qu'il fait. Aussi le site est construit de façon à ce que le client ne puisse pas passer à l'étape 3 si l'étape 2 n'est pas effectué ( panier vide ). De même pour toute les autres étapes. Pour pouvoir avoir accès à une page d'une étape de commande toute les autres étapes doivent avoir été effectuées.
+
+Nous avons choisi de mettre en place un système de timeline afin que l'utilisateur sache à tout moment lors du processus de commande où il en est. 
+
+Evidemment notre site reprends les standards des sites de e-commerces comparable d'un point de vue visuel. Ces standard sont surtout dans le placement des boutons présent sur chacun de ces sites, le tableau correspondant au panier, la navbar. 
+
+Avec notre client nous avons décider d'opté pour un design simple et clair pour diverse raison. Premièrement Au moins le design est extravagant et sort de l'ordinaire au moins le site vieillira mal avec le temps. Ensuite Au plus un site est clair, au plus l'utilisateur aura facile à l'utiliser.
 
 2. Design 
 
