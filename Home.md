@@ -37,7 +37,7 @@ Le projet est un site web de réservation en ligne pour les produits d'une boula
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+La première prise de contact s'est faite via un groupe messenger afin de discuter du sujet du projet et des tâches à effectuées, tout ceci durant le mois de juillet, les réunions ont été hebdomadaire et nous travaillons en parallèle avec notre groupe messenger afin d'être toujours en contact si besoin pour de petites questions. 
 
 
 # Outils utilisés
