@@ -24,7 +24,7 @@ Django est en python contrairement à Node.js le python est plus facile à appre
 
 ### 2. Organisation du code
 
-Le code est divisé en 5 fichiers principaux.
+Le code est divisé en 6 fichiers principaux.
 
 1. view.py
 
@@ -57,7 +57,8 @@ Ce fichier va définir la structure de la base de donnée : table, key,etc.
 
 ### 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Lorsqu'une requête est envoyé en backend, elle est dirigé sur le chemin d'une api par exemple si l'on passe une commande, la "commande" est envoyé au backend, lui regarde dans le fichier url.py l'adresse du chemin indiqué qui est `api/order`. Celui-ci va indiqué au données d'aller se référer au fichier views.py et de regarder la class `OrderAPIView(APIView)`. Cette classe va utiliser les données stocké dans la request et utiliser la fonction post qui va faire appelle à `OrderSerializer(ModelSerializer)` situé dans le fichier Serializer.py. Celui-ci va permettre de savoir quelle donnée sont attendue sous quelle champs et si elles sont contenues dans la request. Ensuite on retourne dans le fichier views.py si les données sont valides elles sont envoyées en base de données et si non, il y a erreur.
+
 
 # API
 
