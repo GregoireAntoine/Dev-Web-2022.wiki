@@ -19,12 +19,18 @@ En effet Django fournit une page de gestion des données du backend sous forme d
 
 Django est en python contrairement à Node.js le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué. Voici enfin un petit tableau comparatif de node et django.
 
- 
+ ![](https://github.com/GregoireAntoine/Dev-Web-2022/blob/main/image%20wiki/image5wiki.PNG)
 
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+Le code est divisé en 5 fichiers principaux.
+1. view.py
+2. url.py
+3. admin.py
+4.serializer.py
+5.settings.py
+
 
 3. Diagramme de classes UML
 
