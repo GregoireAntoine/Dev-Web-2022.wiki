@@ -10,13 +10,17 @@ Django
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Nous avons choisi d'utiliser Django pour diverse raisons. Premièrement, cette technologie se base sur python qui est un langage de programmation très puissant et qui vise à se rependre de plus en plus dans le monde informatique grâce à ses capacités incroyables dans tous les domaines quels qu'ils soient. Ensuite, Django est composé d’un ensemble de composants et de modules qui facilitent un développement plus rapide et est utilisé par quelques-unes des plus grandes entreprises du monde comme Instagram, Mozilla, Spotify, Quora, YouTube, Reddit, Pinterest, Dropbox, bitly, Google, Disqus, etc. Aussi par rapport à l'API et sa fabrication, Django nous propose un framework django REST qui est un framework puissant qui sérialise les données de l’ORM Django qui gère toutes les migrations de bases de données et les requests SQL. 
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+Django est l’un des frameworks les plus populaires depuis quelques années maintenant et il dispose d’une armée de développeurs professionnels et de soutien du monde entier. Par conséquent, si vous vous perdez en travaillant sur quelque chose dans Django, il existe une énorme communauté où vous pouvez obtenir de l’aide et des conseils d’experts. 
+
+Maintenant si l'on compare Django à son concurrent direct Node.js nous pouvons aussi démontré que l'utilisation de django st plus propice dans notre cas. 
+En effet Django fournit une page de gestion des données du backend sous forme de tableau. Le tout étant excessivement bien structuré. Cela permet un gain de temps considérable dans le développement de l'application web étant donné qu'il n'est alors pas nécessaire de construire toute la partie géré à la gestion des données et de la base de données en elle même. 
+
+Django est en python contrairement à Node.js le python est plus facile à apprendre lorsque l'ont désir faire des choses plus poussée contrairement au javascript qui peut devenir assez compliqué. Voici enfin un petit tableau comparatif de node et django.
+
+ 
+
 
 2. Organisation du code
 
