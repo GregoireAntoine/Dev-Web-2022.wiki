@@ -19,6 +19,8 @@ Et pour finir, nous nous sommes occupé de la mise en page du site.
 
 ## Historique de conception
 
+L'évolution du projet c'est fait comme prévu à une exception près. En effet à la base du projet nous avions décidez de réaliser l'ensemble du projet(backend et frontend) en django qui est un framework réputé car il permet de faire ces deux partie et s'occupe lui même des routes ce qui était un gain de temps considérable. Mais après discussion avec le professeur à la fin de la réalisation du projet, nous nous sommes rendu compte que nous ne pouvions pas utiliser django pour le front-end et nous avons donc du refaire toute la partie front-end avec un nouveau langage qui se trouve être Angular. 
+
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
 ## Bugs résiduels / dette technique
@@ -33,6 +35,4 @@ Et pour finir, nous nous sommes occupé de la mise en page du site.
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan [nom étud. 2]
 
-... 
