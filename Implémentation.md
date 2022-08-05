@@ -21,6 +21,8 @@ Et pour finir, nous nous sommes occupé de la mise en page du site.
 
 L'évolution du projet c'est fait comme prévu à une exception près. En effet à la base du projet nous avions décidez de réaliser l'ensemble du projet(backend et frontend) en django qui est un framework réputé car il permet de faire ces deux partie et s'occupe lui même des routes ce qui était un gain de temps considérable. Mais après discussion avec le professeur à la fin de la réalisation du projet, nous nous sommes rendu compte que nous ne pouvions pas utiliser django pour le front-end et nous avons donc du refaire toute la partie front-end avec un nouveau langage qui se trouve être Angular. 
 
+Nous avons aussi rencontré quelques soucis quand à la partie du login. En effet désireux de faire les choses le plus professionnellement possible nous voulions mettre en place un système de token qui nous permettait de récupérer les informations de l'utilisateur lors de son utilisation du site web pour sa commande. Mais la récupération de ce token a été un vrai challenge.
+
 [Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
 
 ## Bugs résiduels / dette technique
