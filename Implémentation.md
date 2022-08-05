@@ -5,8 +5,17 @@
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
+Au vu de la difficulté d'organiser des sprint hebdomadaire comme la méthode Agile le demande, nos sprint ont été plus longs et donc nous n'avons pas sut en faire autant que l'on voulait.
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+Premièrement nous avons réalisé le mvp qui consistait à un simple module de commande sans connexion, l'utilisateur devait ajouter son nom dans la commande.
+
+Ensuite pour le sprint suivant, nous avons ensuite mis en place les modules de connexions afin que l'utilasteur soit authentifier lors sa commande.
+
+Après cela, nous avons mit en place un system d'affichage des bests-sellers.
+
+Enfin pour le dernier sprint nous avons finaliser la page home reprennant les éléments descriptif du site et de la boulangerie.
+
+Et pour finir, nous nous sommes occupé de la mise en page du site.
 
 ## Historique de conception
 
@@ -18,7 +27,7 @@
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan Grégoire ANTOINE
 
 [Lien vers la description de l'US implémentée]
 
