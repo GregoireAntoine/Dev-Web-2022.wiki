@@ -101,5 +101,8 @@ Nous avons aussi ajouter un dossier environnement dans le dossier `/src` celui r
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
 ### 5.  Fonctionnement
+Exemple : validation d'une commande
+
+
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
